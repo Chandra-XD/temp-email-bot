@@ -1,1 +1,1 @@
-services:  temp-email-bot:    build: .    env_file:      - .env    restart: unless-stopped
+{"services": {"temp-email-bot": {"build": ".", "env_file": [".env"], "restart": "unless-stopped"}}}
